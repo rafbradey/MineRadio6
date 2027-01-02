@@ -1,0 +1,67 @@
+plugins {
+	id 'net.neoforged.moddev' version '2.0.152'
+}
+
+version = '1.0.0+mc26.4.1'
+group = 'com.mineradio6'
+
+base {
+	archivesName = 'mineradio6-neoforge'
+}
+
+repositories {
+	mavenCentral()
+}
+
+neoForge {
+	version = '26.4.1.8-beta'
+	runs {
+		client {
+			client()
+		}
+	}
+	mods {
+		mineradio6 {
+			sourceSet sourceSets.main
+		}
+	}
+}
+
+tasks.matching { it.hasProperty('javaExecutable') }.configureEach {
+	it.javaExecutable.set(file("${System.getProperty('java.home')}/bin/java.exe"))
+}
+tasks.matching { it.hasProperty('toolsJavaExecutable') }.configureEach {
+	it.toolsJavaExecutable.set(file("${System.getProperty('java.home')}/bin/java.exe"))
+}
+
+sourceSets {
+	main {
+		java {
+			srcDir '../shared-core/src/main/java'
+		}
+	}
+}
+
+dependencies {
+	implementation 'javazoom:jlayer:1.0.1'
+	jarJar 'javazoom:jlayer:1.0.1'
+}
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
+
+tasks.withType(JavaCompile).configureEach {
+	javaCompiler.set(javaToolchains.compilerFor {
+		languageVersion = JavaLanguageVersion.of(26)
+	})
+	it.options.release = 25
+	it.options.encoding = 'UTF-8'
+}
+
+jar {
+	from('LICENSE') {
+		rename { "${it}_mineradio6" }
+	}
+}

@@ -1,0 +1,59 @@
+plugins {
+	id 'net.neoforged.moddev.legacyforge' version '2.0.152'
+}
+
+version = '1.0.0+mc1.20.1'
+group = 'com.mineradio6'
+
+base {
+	archivesName = 'mineradio6-forge'
+}
+
+repositories {
+	mavenCentral()
+}
+
+legacyForge {
+	version = '1.20.1-47.4.32'
+	runs {
+		client {
+			client()
+		}
+	}
+	mods {
+		mineradio6 {
+			sourceSet sourceSets.main
+		}
+	}
+}
+
+sourceSets {
+	main {
+		java {
+			srcDir '../shared-core/src/main/java'
+			srcDir '../ui-1.20.1/src/main/java'
+		}
+	}
+}
+
+dependencies {
+	implementation 'javazoom:jlayer:1.0.1'
+	additionalRuntimeClasspath 'javazoom:jlayer:1.0.1'
+	jarJar 'javazoom:jlayer:1.0.1'
+}
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_17
+	targetCompatibility = JavaVersion.VERSION_17
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 17
+	it.options.encoding = 'UTF-8'
+}
+
+jar {
+	from('LICENSE') {
+		rename { "${it}_mineradio6" }
+	}
+}

@@ -1,0 +1,61 @@
+All Rights Reserved (with Limited Permissions)
+
+Copyright (c) 2026 raf5000
+
+This license applies exclusively to MineRadio 6's original source code,
+original mod assets (such as the mod icon, UI layouts, and custom graphics
+created by the author), and compiled binaries.
+
+-------------------------------------------------------------------------------
+Permitted Uses
+-------------------------------------------------------------------------------
+1. Personal Modification & Contributions:
+   You may view the source code, fork the repository on GitHub, and modify or
+   compile the code for your own personal, private use, or to submit pull
+   requests and patches to the official MineRadio 6 repository.
+
+2. External Mod Dependencies (Addons & Integrations):
+   Other mods and addons may depend on MineRadio 6 as an external required or
+   optional dependency, provided that MineRadio 6 is NOT bundled, shaded, or
+   re-hosted and users download it directly from its official distribution
+   pages (Modrinth, CurseForge, or official GitHub Releases).
+
+3. Modpacks:
+   Modpacks may include MineRadio 6 only by referencing or linking to its
+   official distribution pages (Modrinth, CurseForge, or official GitHub
+   Releases) without re-hosting the JAR file.
+
+-------------------------------------------------------------------------------
+Restrictions (Explicit Prior Written Permission Required)
+-------------------------------------------------------------------------------
+Unless you have explicit prior written permission from the author, you may NOT:
+- Re-upload, mirror, or publicly redistribute MineRadio 6's compiled binaries
+  (JARs), original assets, or modified builds/forks on any website, launcher,
+  or platform — whether free or for profit.
+- Bundle, shade, jar-in-jar, or embed MineRadio 6's code, JAR, or original
+  assets inside another mod, modpack archive, or software product.
+- Sell, paywall, monetize (including ad-links, creator payout reuploads, or
+  paid access), or otherwise commercially exploit MineRadio 6 or derivatives
+  of it.
+
+For permission requests (such as commercial use or bundling), please contact
+the author via the official GitHub repository.
+
+-------------------------------------------------------------------------------
+Third-Party Libraries
+-------------------------------------------------------------------------------
+This mod bundles javazoom:jlayer:1.0.1 (LGPL-2.1) unmodified for MP3 decoding.
+The LGPL-2.1 license applies solely to JLayer, not to MineRadio 6 itself.
+
+-------------------------------------------------------------------------------
+Third-Party Content, Icons & Trademarks Disclaimer
+-------------------------------------------------------------------------------
+MineRadio 6 does NOT host, store, or claim ownership over any third-party
+music, live radio broadcasts, station icons/logos, or album cover artwork.
+
+All radio streams, songs, station names, third-party icons, logos, metadata,
+and cover art remain the sole property of their respective owners (including
+Nightride FM, SomaFM, Radio Browser stations, and Spotify).
+
+MineRadio 6 is an independent client-side mod and is not affiliated with,
+endorsed by, or sponsored by Mojang, Microsoft, Rockstar Games, or Spotify.

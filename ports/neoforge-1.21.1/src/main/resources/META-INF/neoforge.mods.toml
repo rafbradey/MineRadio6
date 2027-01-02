@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/rafbradey/MineRadio6/issues"
+
+[[mods]]
+modId="mineradio6"
+version="1.0.0+mc1.21.1"
+displayName="MineRadio 6"
+displayURL="https://github.com/rafbradey/MineRadio6"
+logoFile="assets/mineradio6/icon.png"
+authors="raf5000"
+description='''GTA 6-style live internet radio HUD for Minecraft with 40,000+ live stations, pixel-art country flags, slow-mo tuning, and optional Spotify Connect with cover art.'''
+
+[[dependencies.mineradio6]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.mineradio6]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="CLIENT"

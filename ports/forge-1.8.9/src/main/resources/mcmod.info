@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "mineradio6",
+    "name": "MineRadio 6",
+    "description": "GTA 6-style live internet radio HUD for Minecraft with 60,000+ live stations, official station logos, pixel-art country flags, and optional Spotify integration.",
+    "version": "1.0.0+mc1.8.9",
+    "mcversion": "1.8.9",
+    "url": "https://github.com/rafbradey/MineRadio6",
+    "updateUrl": "",
+    "authorList": ["raf5000"],
+    "credits": "Bundles JLayer 1.0.1 (LGPL-2.1). Streams from Nightride FM, SomaFM, and Radio Browser.",
+    "logoFile": "assets/mineradio6/icon.png",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
